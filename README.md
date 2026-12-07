@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/sushilsahoo06/DSA-2/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sushilsahoo06/DSA-2/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/sushilsahoo06/DSA-2/tree/master/0234-palindrome-linked-list) |
+| [0647-palindromic-substrings](https://github.com/sushilsahoo06/DSA-2/tree/master/0647-palindromic-substrings) |
 | [1048-longest-string-chain](https://github.com/sushilsahoo06/DSA-2/tree/master/1048-longest-string-chain) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sushilsahoo06/DSA-2/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/sushilsahoo06/DSA-2/tree/master/0300-longest-increasing-subsequence) |
 | [0368-largest-divisible-subset](https://github.com/sushilsahoo06/DSA-2/tree/master/0368-largest-divisible-subset) |
 | [0486-predict-the-winner](https://github.com/sushilsahoo06/DSA-2/tree/master/0486-predict-the-winner) |
+| [0647-palindromic-substrings](https://github.com/sushilsahoo06/DSA-2/tree/master/0647-palindromic-substrings) |
 | [0877-stone-game](https://github.com/sushilsahoo06/DSA-2/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/sushilsahoo06/DSA-2/tree/master/0907-sum-of-subarray-minimums) |
 | [1048-longest-string-chain](https://github.com/sushilsahoo06/DSA-2/tree/master/1048-longest-string-chain) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/sushilsahoo06/DSA-2/tree/master/0032-longest-valid-parentheses) |
 | [0072-edit-distance](https://github.com/sushilsahoo06/DSA-2/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/sushilsahoo06/DSA-2/tree/master/0115-distinct-subsequences) |
+| [0647-palindromic-substrings](https://github.com/sushilsahoo06/DSA-2/tree/master/0647-palindromic-substrings) |
 | [0856-score-of-parentheses](https://github.com/sushilsahoo06/DSA-2/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sushilsahoo06/DSA-2/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1048-longest-string-chain](https://github.com/sushilsahoo06/DSA-2/tree/master/1048-longest-string-chain) |
