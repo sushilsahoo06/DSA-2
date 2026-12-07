@@ -1,30 +1,30 @@
 class Solution {
 public:
-    int dp[501][501];
-    int solve(string & word1 , string &word2 , int m , int n){
-        if (m == 0) {
-            return n;
-        }
-        if (n == 0) {
-            return m;
-        }
-        if(dp[m][n] != -1){
-            return dp[m][n];
-        }
-        if(word1[m-1] == word2[n-1]){
-            return dp[m][n]=solve(word1, word2, m-1 , n-1);
-        }else{
-            int replace = 1+solve(word1, word2, m-1 , n-1);
-            int det = 1+solve(word1, word2, m-1 , n);
-            int insert=1+solve(word1, word2, m , n-1);
-
-            return dp[m][n]=min({replace , det , insert});
-        }
-    }
     int minDistance(string word1, string word2) {
-        int m = word1.length();
-        int n= word2.length();
-        memset(dp, -1,sizeof(dp));
-        return solve(word1 ,word2 ,m ,n);
+        int m= word1.size();
+        int n= word2.size();
+        
+        vector<vector<int>>dp(m+1 , vector<int>(n+1,0));
+        for (int row = 0; row < m + 1; row++) {
+            dp[row][0] = row;
+        }
+        for (int col = 0; col < n + 1; col++) {
+            dp[0][col] = col;
+        }
+        
+        for(int i=1;i<m+1 ; i++){
+            for(int j=1 ;j< n+1 ; j++){
+                if(word1[i-1] == word2[j-1]){
+                    dp[i][j]= dp[i-1][j-1];
+                }else{
+                    dp[i][j] = 1+ min({
+                        dp[i][j-1], // insert
+                        dp[i-1][j],// delete
+                        dp[i-1][j-1]//replace
+                    });
+                }
+            }
+        }
+        return dp[m][n];
     }
 };
