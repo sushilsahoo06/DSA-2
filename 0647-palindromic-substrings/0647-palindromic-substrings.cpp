@@ -1,15 +1,22 @@
 class Solution {
 public:
     int countSubstrings(string s) {
-        int n = s.size();
-        vector<vector<bool>> dp(n, vector<bool>(n, false));
-        int count = 0;
+        int n=s.length();
+        vector<vector<bool>>dp(n,vector<bool>(n,false));
 
-        // Iterate backward for i so dp[i + 1][j - 1] is already computed
-        for (int i = n - 1; i >= 0; i--) {
-            for (int j = i; j < n; j++) {
-                if (s[i] == s[j] && (j - i <= 2 || dp[i + 1][j - 1])) {
+        int count=0;
+        for(int L=1 ;L<=n;L++){
+            for(int i=0;i+L-1 < n ;i++){
+                int j=i+L-1;
+                if(i==j){
                     dp[i][j] = true;
+                }else if(i+1 == j){
+                    dp[i][j] =(s[i]==s[j]);
+                }else{
+                    dp[i][j]=( s[i]==s[j] && dp[i+1][j-1]);
+                }
+
+                if(dp[i][j] == true){
                     count++;
                 }
             }
