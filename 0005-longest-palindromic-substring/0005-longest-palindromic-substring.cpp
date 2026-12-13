@@ -1,29 +1,33 @@
 class Solution {
 public:
     string longestPalindrome(string s) {
-        int n = static_cast<int>(s.size());
-        if (n <= 1) return s;
-
-        int bestStart = 0;
-        int bestLen = 1;
-
-        auto expand = [&](int left, int right) {
-            while (left >= 0 && right < n && s[left] == s[right]) {
-                int currLen = right - left + 1;
-                if (currLen > bestLen) {
-                    bestStart = left;
-                    bestLen = currLen;
-                }
-                --left;
-                ++right;
-            }
-        };
-
-        for (int i = 0; i < n; ++i) {
-            expand(i, i);     // Odd length center
-            expand(i, i + 1); // Even length center
+        int n=s.length();
+        vector<vector<bool>>dp(n , vector<bool>(n));
+        int maxL=0;
+        int idx=0;
+        for(int i=0;i<n;i++){
+            dp[i][i]=true;
+            maxL=1;
         }
+        for(int L=2;L<= n;L++){
+            for(int i=0;i<n-L+1;i++){
+                int j=i+L-1;
 
-        return s.substr(bestStart, bestLen);
+                if(s[i] == s[j] && L==2){
+                    dp[i][j]=true;
+                    maxL=2;
+                    idx=i;
+                }else if(s[i] == s[j] && dp[i+1][j-1]){
+                    dp[i][j]=true;
+                    if(j-i+1 > maxL){
+                        maxL=j-i+1;
+                        idx=i;
+                    }
+                }else{
+                    dp[i][j]= false;
+                }
+            }
+        }
+        return s.substr(idx,maxL);
     }
 };
