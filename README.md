@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/sushilsahoo06/DSA-2/tree/master/0300-longest-increasing-subsequence) |
 | [0368-largest-divisible-subset](https://github.com/sushilsahoo06/DSA-2/tree/master/0368-largest-divisible-subset) |
 | [0486-predict-the-winner](https://github.com/sushilsahoo06/DSA-2/tree/master/0486-predict-the-winner) |
+| [0516-longest-palindromic-subsequence](https://github.com/sushilsahoo06/DSA-2/tree/master/0516-longest-palindromic-subsequence) |
 | [0647-palindromic-substrings](https://github.com/sushilsahoo06/DSA-2/tree/master/0647-palindromic-substrings) |
 | [0877-stone-game](https://github.com/sushilsahoo06/DSA-2/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/sushilsahoo06/DSA-2/tree/master/0907-sum-of-subarray-minimums) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/sushilsahoo06/DSA-2/tree/master/0032-longest-valid-parentheses) |
 | [0072-edit-distance](https://github.com/sushilsahoo06/DSA-2/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/sushilsahoo06/DSA-2/tree/master/0115-distinct-subsequences) |
+| [0516-longest-palindromic-subsequence](https://github.com/sushilsahoo06/DSA-2/tree/master/0516-longest-palindromic-subsequence) |
 | [0647-palindromic-substrings](https://github.com/sushilsahoo06/DSA-2/tree/master/0647-palindromic-substrings) |
 | [0856-score-of-parentheses](https://github.com/sushilsahoo06/DSA-2/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sushilsahoo06/DSA-2/tree/master/0921-minimum-add-to-make-parentheses-valid) |
