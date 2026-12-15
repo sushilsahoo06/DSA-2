@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/sushilsahoo06/DSA-2/tree/master/0907-sum-of-subarray-minimums) |
 | [1048-longest-string-chain](https://github.com/sushilsahoo06/DSA-2/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/sushilsahoo06/DSA-2/tree/master/1092-shortest-common-supersequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sushilsahoo06/DSA-2/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1406-stone-game-iii](https://github.com/sushilsahoo06/DSA-2/tree/master/1406-stone-game-iii) |
 | [1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons](https://github.com/sushilsahoo06/DSA-2/tree/master/1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/sushilsahoo06/DSA-2/tree/master/1911-maximum-alternating-subsequence-sum) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/sushilsahoo06/DSA-2/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/sushilsahoo06/DSA-2/tree/master/1092-shortest-common-supersequence) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/sushilsahoo06/DSA-2/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/sushilsahoo06/DSA-2/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sushilsahoo06/DSA-2/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sushilsahoo06/DSA-2/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sushilsahoo06/DSA-2/tree/master/3517-smallest-palindromic-rearrangement-i) |
